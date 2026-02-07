@@ -3,8 +3,7 @@ const cors = require('cors')
 const connectDB = require('./config/db')
 const app = require('./app')
 
-const dns = require('dns')
-dns.setServers(['8.8.8.8', '8.8.4.4'])
+
 
 dotenv.config()
 
